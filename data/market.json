@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T03:53:28.882Z",
+  "generatedAt": "2026-11-30T04:26:02.876Z",
   "source": "FRED — Federal Reserve Bank of St. Louis (fred.stlouisfed.org)",
   "thresholds": {
     "yieldBp": 25,
@@ -83,22 +83,22 @@
   "suggestions": {
     "bonds": {
       "value": 0,
-      "reason": "Lợi suất US10Y trên Bản Đồ Tài Sản +3.0 bp/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±8.3 bp/tháng — lợi suất tăng thì giá trái phiếu giảm. (Đối chiếu FRED: Lợi suất 10 năm 4.66% → 4.85% (+19 điểm cơ bản trong 3 tháng; ngưỡng ±25).)",
-      "asOf": "2026-11-26",
+      "reason": "Lợi suất US10Y trên Bản Đồ Tài Sản +5.9 bp/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±8.3 bp/tháng — lợi suất tăng thì giá trái phiếu giảm. (Đối chiếu FRED: Lợi suất 10 năm 4.66% → 4.85% (+19 điểm cơ bản trong 3 tháng; ngưỡng ±25).)",
+      "asOf": "2026-11-30",
       "confidence": "cao",
       "source": "dautu"
     },
     "stocks": {
       "value": -1,
-      "reason": "S&P 500 trên Bản Đồ Tài Sản -2.21%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: S&P 500 -6.4% trong 3 tháng (7676 → 7183; ngưỡng ±3%).)",
-      "asOf": "2026-11-26",
+      "reason": "S&P 500 trên Bản Đồ Tài Sản -1.70%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: S&P 500 -6.4% trong 3 tháng (7676 → 7183; ngưỡng ±3%).)",
+      "asOf": "2026-11-30",
       "confidence": "cao",
       "source": "dautu"
     },
     "usd": {
       "value": 1,
-      "reason": "DXY trên Bản Đồ Tài Sản +1.42%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±0.5%/tháng. (Đối chiếu FRED: Chỉ số USD rộng +4.7% trong 3 tháng (ngưỡng ±1.5%).)",
-      "asOf": "2026-11-26",
+      "reason": "DXY trên Bản Đồ Tài Sản +1.57%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±0.5%/tháng. (Đối chiếu FRED: Chỉ số USD rộng +4.7% trong 3 tháng (ngưỡng ±1.5%).)",
+      "asOf": "2026-11-30",
       "confidence": "cao",
       "source": "dautu"
     },
@@ -110,8 +110,8 @@
     },
     "commodities": {
       "value": -1,
-      "reason": "Rổ hàng hoá DBC trên Bản Đồ Tài Sản -2.13%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: Chỉ số hàng hóa IMF +14.3% trong 3 tháng (số liệu tháng 09/2026, trễ ~89 ngày).)",
-      "asOf": "2026-11-26",
+      "reason": "Rổ hàng hoá DBC trên Bản Đồ Tài Sản -1.61%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: Chỉ số hàng hóa IMF +14.3% trong 3 tháng (số liệu tháng 09/2026, trễ ~90 ngày).)",
+      "asOf": "2026-11-30",
       "confidence": "cao",
       "source": "dautu"
     },
@@ -187,14 +187,14 @@
     },
     "vnRateCycle": {
       "value": "normal",
-      "reason": "Lãi suất tái cấp vốn giữ nguyên 4.5% từ 19/03/2023 (45 tháng) — chưa có chu kỳ tăng/giảm chính thức. Liên ngân hàng ngày //: qua đêm 4.84%, 1 tuần 5.3%, 3 tháng 7.86%.",
+      "reason": "Lãi suất tái cấp vốn giữ nguyên 4.5% từ 19/03/2023 (45 tháng) — chưa có chu kỳ tăng/giảm chính thức. Liên ngân hàng ngày //: qua đêm 6.05%, 1 tuần 6.05%, 3 tháng 7.84%.",
       "asOf": "2023-03-19",
       "confidence": "cao"
     }
   },
   "vn": {
     "ok": true,
-    "fetchedAt": "2026-11-29T03:53:28.580Z",
+    "fetchedAt": "2026-11-30T04:26:02.857Z",
     "rates": {
       "refi": {
         "value": 4.5,
@@ -208,10 +208,10 @@
       },
       "interbank": {
         "date": null,
-        "overnight": 4.84,
-        "w1": 5.3,
-        "m1": 3.48,
-        "m3": 7.86
+        "overnight": 6.05,
+        "w1": 6.05,
+        "m1": 6.11,
+        "m3": 7.84
       }
     },
     "credit": {
