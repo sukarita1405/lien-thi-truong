@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T04:38:31.385Z",
+  "generatedAt": "2026-12-06T04:11:20.569Z",
   "source": "FRED — Federal Reserve Bank of St. Louis (fred.stlouisfed.org)",
   "thresholds": {
     "yieldBp": 25,
@@ -110,7 +110,7 @@
     },
     "commodities": {
       "value": -1,
-      "reason": "Rổ hàng hoá DBC trên Bản Đồ Tài Sản -1.61%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: Chỉ số hàng hóa IMF +16.2% trong 3 tháng (số liệu tháng 10/2026, trễ ~65 ngày).)",
+      "reason": "Rổ hàng hoá DBC trên Bản Đồ Tài Sản -1.61%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: Chỉ số hàng hóa IMF +16.2% trong 3 tháng (số liệu tháng 10/2026, trễ ~66 ngày).)",
       "asOf": "2026-11-30",
       "confidence": "cao",
       "source": "dautu"
@@ -194,7 +194,7 @@
   },
   "vn": {
     "ok": true,
-    "fetchedAt": "2026-12-05T04:38:31.083Z",
+    "fetchedAt": "2026-12-06T04:11:20.549Z",
     "rates": {
       "refi": {
         "value": 4.5,
