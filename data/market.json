@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T12:13:32.794Z",
+  "generatedAt": "2026-12-12T12:27:26.470Z",
   "source": "FRED — Federal Reserve Bank of St. Louis (fred.stlouisfed.org)",
   "thresholds": {
     "yieldBp": 25,
@@ -11,13 +11,13 @@
   "series": {
     "DGS10": {
       "label": "Lợi suất Trái Phiếu Kho Bạc Mỹ 10 năm (%)",
-      "date": "2026-12-09",
-      "value": 4.92
+      "date": "2026-12-10",
+      "value": 4.93
     },
     "DFF": {
       "label": "Lãi suất Fed Funds hiệu dụng, ngày (%)",
-      "date": "2026-12-09",
-      "value": 3.89
+      "date": "2026-12-10",
+      "value": 4.14
     },
     "M2SL": {
       "label": "Cung tiền M2 (tỷ USD)",
@@ -26,8 +26,8 @@
     },
     "SP500": {
       "label": "S&P 500",
-      "date": "2026-12-09",
-      "value": 7258.07
+      "date": "2026-12-11",
+      "value": 7066.17
     },
     "DTWEXBGS": {
       "label": "Chỉ số USD rộng (Nominal Broad Dollar Index)",
@@ -83,14 +83,14 @@
   "suggestions": {
     "bonds": {
       "value": 1,
-      "reason": "Lợi suất US10Y trên Bản Đồ Tài Sản -12.1 bp/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±8.3 bp/tháng — lợi suất giảm thì giá trái phiếu tăng. (Đối chiếu FRED: Lợi suất 10 năm 4.83% → 4.92% (+9 điểm cơ bản trong 3 tháng; ngưỡng ±25).)",
+      "reason": "Lợi suất US10Y trên Bản Đồ Tài Sản -12.1 bp/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±8.3 bp/tháng — lợi suất giảm thì giá trái phiếu tăng. (Đối chiếu FRED: Lợi suất 10 năm 4.95% → 4.93% (-2 điểm cơ bản trong 3 tháng; ngưỡng ±25).)",
       "asOf": "2026-12-11",
       "confidence": "cao",
       "source": "dautu"
     },
     "stocks": {
       "value": -1,
-      "reason": "S&P 500 trên Bản Đồ Tài Sản -2.70%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: S&P 500 -5.0% trong 3 tháng (7636 → 7258; ngưỡng ±3%).)",
+      "reason": "S&P 500 trên Bản Đồ Tài Sản -2.70%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: S&P 500 -7.7% trong 3 tháng (7657 → 7066; ngưỡng ±3%).)",
       "asOf": "2026-12-11",
       "confidence": "cao",
       "source": "dautu"
@@ -110,25 +110,25 @@
     },
     "commodities": {
       "value": -1,
-      "reason": "Rổ hàng hoá DBC trên Bản Đồ Tài Sản -2.47%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: Chỉ số hàng hóa IMF +16.2% trong 3 tháng (số liệu tháng 10/2026, trễ ~72 ngày).)",
+      "reason": "Rổ hàng hoá DBC trên Bản Đồ Tài Sản -2.47%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: Chỉ số hàng hóa IMF +16.2% trong 3 tháng (số liệu tháng 10/2026, trễ ~73 ngày).)",
       "asOf": "2026-12-11",
       "confidence": "cao",
       "source": "dautu"
     },
     "fedCycle": {
       "value": "hiking",
-      "reason": "Lãi suất Fed 3.62% → 3.89% trong 6 tháng (+0.27 điểm %; ngưỡng ±0,2).",
-      "asOf": "2026-12-09",
+      "reason": "Lãi suất Fed 3.62% → 4.14% trong 6 tháng (+0.52 điểm %; ngưỡng ±0,2).",
+      "asOf": "2026-12-10",
       "confidence": "cao"
     },
     "creditInputs": {
       "value": {
         "m2yoy": 5.89,
-        "fedRate": 3.89,
-        "treasury10y": 4.92
+        "fedRate": 4.14,
+        "treasury10y": 4.93
       },
-      "reason": "M2 YoY 5.89% (tháng 10/2026), lãi suất Fed 3.89%, lợi suất 10 năm 4.92%.",
-      "asOf": "2026-12-09",
+      "reason": "M2 YoY 5.89% (tháng 10/2026), lãi suất Fed 4.14%, lợi suất 10 năm 4.93%.",
+      "asOf": "2026-12-10",
       "confidence": "cao"
     },
     "debtGdpLevel": {
@@ -193,13 +193,13 @@
         "creditYoy": 16.81,
         "policyRate": 4.5
       },
-      "reason": "Dư nợ tín dụng toàn nền kinh tế tháng 09/2026: 20.769.227 tỷ đồng, tăng 16.81% so với cùng kỳ (11.69% từ đầu năm). Lãi suất điều hành (tái cấp vốn) 4.5%. ⚠ Không tải được SBV lần này (SBV /o/article/v1.0/articles?scopeKey=20117&: HTTP 403) — đang dùng số liệu lấy lúc 2026-12-10.",
+      "reason": "Dư nợ tín dụng toàn nền kinh tế tháng 09/2026: 20.769.227 tỷ đồng, tăng 16.81% so với cùng kỳ (11.69% từ đầu năm). Lãi suất điều hành (tái cấp vốn) 4.5%. ⚠ Không tải được SBV lần này (SBV /vi/trang-chu: hết thời gian chờ) — đang dùng số liệu lấy lúc 2026-12-10.",
       "asOf": "2026-09-30",
       "confidence": "thấp"
     },
     "vnRateCycle": {
       "value": "normal",
-      "reason": "Lãi suất tái cấp vốn giữ nguyên 4.5% từ 19/03/2023 (45 tháng) — chưa có chu kỳ tăng/giảm chính thức. Liên ngân hàng ngày //: qua đêm 4.08%, 1 tuần 4.32%, 3 tháng 7.85%. ⚠ Không tải được SBV lần này (SBV /o/article/v1.0/articles?scopeKey=20117&: HTTP 403) — đang dùng số liệu lấy lúc 2026-12-10.",
+      "reason": "Lãi suất tái cấp vốn giữ nguyên 4.5% từ 19/03/2023 (45 tháng) — chưa có chu kỳ tăng/giảm chính thức. Liên ngân hàng ngày //: qua đêm 4.08%, 1 tuần 4.32%, 3 tháng 7.85%. ⚠ Không tải được SBV lần này (SBV /vi/trang-chu: hết thời gian chờ) — đang dùng số liệu lấy lúc 2026-12-10.",
       "asOf": "2023-03-19",
       "confidence": "thấp"
     }
@@ -234,9 +234,9 @@
       "yoy": 16.81
     },
     "stale": true,
-    "staleReason": "SBV /o/article/v1.0/articles?scopeKey=20117&: HTTP 403"
+    "staleReason": "SBV /vi/trang-chu: hết thời gian chờ"
   },
   "errors": [
-    "SBV /o/article/v1.0/articles?scopeKey=20117&: HTTP 403"
+    "SBV /vi/trang-chu: hết thời gian chờ"
   ]
 }
