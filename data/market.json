@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T12:27:26.470Z",
+  "generatedAt": "2026-12-13T10:10:49.008Z",
   "source": "FRED — Federal Reserve Bank of St. Louis (fred.stlouisfed.org)",
   "thresholds": {
     "yieldBp": 25,
@@ -193,13 +193,13 @@
         "creditYoy": 16.81,
         "policyRate": 4.5
       },
-      "reason": "Dư nợ tín dụng toàn nền kinh tế tháng 09/2026: 20.769.227 tỷ đồng, tăng 16.81% so với cùng kỳ (11.69% từ đầu năm). Lãi suất điều hành (tái cấp vốn) 4.5%. ⚠ Không tải được SBV lần này (SBV /vi/trang-chu: hết thời gian chờ) — đang dùng số liệu lấy lúc 2026-12-10.",
+      "reason": "Dư nợ tín dụng toàn nền kinh tế tháng 09/2026: 20.769.227 tỷ đồng, tăng 16.81% so với cùng kỳ (11.69% từ đầu năm). Lãi suất điều hành (tái cấp vốn) 4.5%. ⚠ Không tải được SBV lần này (SBV /o/article/v1.0/articles?scopeKey=20117&: HTTP 403) — đang dùng số liệu lấy lúc 2026-12-10.",
       "asOf": "2026-09-30",
       "confidence": "thấp"
     },
     "vnRateCycle": {
       "value": "normal",
-      "reason": "Lãi suất tái cấp vốn giữ nguyên 4.5% từ 19/03/2023 (45 tháng) — chưa có chu kỳ tăng/giảm chính thức. Liên ngân hàng ngày //: qua đêm 4.08%, 1 tuần 4.32%, 3 tháng 7.85%. ⚠ Không tải được SBV lần này (SBV /vi/trang-chu: hết thời gian chờ) — đang dùng số liệu lấy lúc 2026-12-10.",
+      "reason": "Lãi suất tái cấp vốn giữ nguyên 4.5% từ 19/03/2023 (45 tháng) — chưa có chu kỳ tăng/giảm chính thức. Liên ngân hàng ngày //: qua đêm 4.08%, 1 tuần 4.32%, 3 tháng 7.85%. ⚠ Không tải được SBV lần này (SBV /o/article/v1.0/articles?scopeKey=20117&: HTTP 403) — đang dùng số liệu lấy lúc 2026-12-10.",
       "asOf": "2023-03-19",
       "confidence": "thấp"
     }
@@ -234,9 +234,9 @@
       "yoy": 16.81
     },
     "stale": true,
-    "staleReason": "SBV /vi/trang-chu: hết thời gian chờ"
+    "staleReason": "SBV /o/article/v1.0/articles?scopeKey=20117&: HTTP 403"
   },
   "errors": [
-    "SBV /vi/trang-chu: hết thời gian chờ"
+    "SBV /o/article/v1.0/articles?scopeKey=20117&: HTTP 403"
   ]
 }
