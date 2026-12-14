@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T10:10:49.008Z",
+  "generatedAt": "2026-12-14T10:58:20.638Z",
   "source": "FRED — Federal Reserve Bank of St. Louis (fred.stlouisfed.org)",
   "thresholds": {
     "yieldBp": 25,
@@ -110,7 +110,7 @@
     },
     "commodities": {
       "value": -1,
-      "reason": "Rổ hàng hoá DBC trên Bản Đồ Tài Sản -2.47%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: Chỉ số hàng hóa IMF +16.2% trong 3 tháng (số liệu tháng 10/2026, trễ ~73 ngày).)",
+      "reason": "Rổ hàng hoá DBC trên Bản Đồ Tài Sản -2.47%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: Chỉ số hàng hóa IMF +16.2% trong 3 tháng (số liệu tháng 10/2026, trễ ~74 ngày).)",
       "asOf": "2026-12-11",
       "confidence": "cao",
       "source": "dautu"
@@ -193,13 +193,13 @@
         "creditYoy": 16.81,
         "policyRate": 4.5
       },
-      "reason": "Dư nợ tín dụng toàn nền kinh tế tháng 09/2026: 20.769.227 tỷ đồng, tăng 16.81% so với cùng kỳ (11.69% từ đầu năm). Lãi suất điều hành (tái cấp vốn) 4.5%. ⚠ Không tải được SBV lần này (SBV /o/article/v1.0/articles?scopeKey=20117&: HTTP 403) — đang dùng số liệu lấy lúc 2026-12-10.",
+      "reason": "Dư nợ tín dụng toàn nền kinh tế tháng 09/2026: 20.769.227 tỷ đồng, tăng 16.81% so với cùng kỳ (11.69% từ đầu năm). Lãi suất điều hành (tái cấp vốn) 4.5%. ⚠ Không tải được SBV lần này (SBV /vi/trang-chu: hết thời gian chờ) — đang dùng số liệu lấy lúc 2026-12-10.",
       "asOf": "2026-09-30",
       "confidence": "thấp"
     },
     "vnRateCycle": {
       "value": "normal",
-      "reason": "Lãi suất tái cấp vốn giữ nguyên 4.5% từ 19/03/2023 (45 tháng) — chưa có chu kỳ tăng/giảm chính thức. Liên ngân hàng ngày //: qua đêm 4.08%, 1 tuần 4.32%, 3 tháng 7.85%. ⚠ Không tải được SBV lần này (SBV /o/article/v1.0/articles?scopeKey=20117&: HTTP 403) — đang dùng số liệu lấy lúc 2026-12-10.",
+      "reason": "Lãi suất tái cấp vốn giữ nguyên 4.5% từ 19/03/2023 (45 tháng) — chưa có chu kỳ tăng/giảm chính thức. Liên ngân hàng ngày //: qua đêm 4.08%, 1 tuần 4.32%, 3 tháng 7.85%. ⚠ Không tải được SBV lần này (SBV /vi/trang-chu: hết thời gian chờ) — đang dùng số liệu lấy lúc 2026-12-10.",
       "asOf": "2023-03-19",
       "confidence": "thấp"
     }
@@ -234,9 +234,9 @@
       "yoy": 16.81
     },
     "stale": true,
-    "staleReason": "SBV /o/article/v1.0/articles?scopeKey=20117&: HTTP 403"
+    "staleReason": "SBV /vi/trang-chu: hết thời gian chờ"
   },
   "errors": [
-    "SBV /o/article/v1.0/articles?scopeKey=20117&: HTTP 403"
+    "SBV /vi/trang-chu: hết thời gian chờ"
   ]
 }
