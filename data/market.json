@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T04:04:24.989Z",
+  "generatedAt": "2026-12-23T03:31:47.421Z",
   "source": "FRED — Federal Reserve Bank of St. Louis (fred.stlouisfed.org)",
   "thresholds": {
     "yieldBp": 25,
@@ -11,23 +11,23 @@
   "series": {
     "DGS10": {
       "label": "Lợi suất Trái Phiếu Kho Bạc Mỹ 10 năm (%)",
-      "date": "2026-12-18",
-      "value": 4.98
+      "date": "2026-12-21",
+      "value": 5.02
     },
     "DFF": {
       "label": "Lãi suất Fed Funds hiệu dụng, ngày (%)",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "value": 4.14
     },
     "M2SL": {
       "label": "Cung tiền M2 (tỷ USD)",
-      "date": "2026-10-01",
-      "value": 23532.8
+      "date": "2026-11-01",
+      "value": 23623.4
     },
     "SP500": {
       "label": "S&P 500",
-      "date": "2026-12-18",
-      "value": 7301.33
+      "date": "2026-12-21",
+      "value": 7349.16
     },
     "DTWEXBGS": {
       "label": "Chỉ số USD rộng (Nominal Broad Dollar Index)",
@@ -83,14 +83,14 @@
   "suggestions": {
     "bonds": {
       "value": 1,
-      "reason": "Lợi suất US10Y trên Bản Đồ Tài Sản -12.1 bp/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±8.3 bp/tháng — lợi suất giảm thì giá trái phiếu tăng. (Đối chiếu FRED: Lợi suất 10 năm 5.01% → 4.98% (-3 điểm cơ bản trong 3 tháng; ngưỡng ±25).)",
+      "reason": "Lợi suất US10Y trên Bản Đồ Tài Sản -12.1 bp/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±8.3 bp/tháng — lợi suất giảm thì giá trái phiếu tăng. (Đối chiếu FRED: Lợi suất 10 năm 4.96% → 5.02% (+6 điểm cơ bản trong 3 tháng; ngưỡng ±25).)",
       "asOf": "2026-12-11",
       "confidence": "cao",
       "source": "dautu"
     },
     "stocks": {
       "value": -1,
-      "reason": "S&P 500 trên Bản Đồ Tài Sản -2.70%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: S&P 500 -4.6% trong 3 tháng (7651 → 7301; ngưỡng ±3%).)",
+      "reason": "S&P 500 trên Bản Đồ Tài Sản -2.70%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: S&P 500 -5.4% trong 3 tháng (7765 → 7349; ngưỡng ±3%).)",
       "asOf": "2026-12-11",
       "confidence": "cao",
       "source": "dautu"
@@ -116,7 +116,7 @@
     },
     "commodities": {
       "value": -1,
-      "reason": "Rổ hàng hoá DBC trên Bản Đồ Tài Sản -2.47%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: Chỉ số hàng hóa IMF +1.5% trong 3 tháng (số liệu tháng 11/2026, trễ ~51 ngày). ⚠ Ngược chiều với Dầu Brent (-36.3%).)",
+      "reason": "Rổ hàng hoá DBC trên Bản Đồ Tài Sản -2.47%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: Chỉ số hàng hóa IMF +1.5% trong 3 tháng (số liệu tháng 11/2026, trễ ~52 ngày). ⚠ Ngược chiều với Dầu Brent (-36.3%).)",
       "asOf": "2026-12-11",
       "confidence": "cao",
       "source": "dautu"
@@ -124,17 +124,17 @@
     "fedCycle": {
       "value": "hiking",
       "reason": "Lãi suất Fed 3.63% → 4.14% trong 6 tháng (+0.51 điểm %; ngưỡng ±0,2).",
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-21",
       "confidence": "cao"
     },
     "creditInputs": {
       "value": {
-        "m2yoy": 5.89,
+        "m2yoy": 6.16,
         "fedRate": 4.14,
-        "treasury10y": 4.98
+        "treasury10y": 5.02
       },
-      "reason": "M2 YoY 5.89% (tháng 10/2026), lãi suất Fed 4.14%, lợi suất 10 năm 4.98%.",
-      "asOf": "2026-12-18",
+      "reason": "M2 YoY 6.16% (tháng 11/2026), lãi suất Fed 4.14%, lợi suất 10 năm 5.02%.",
+      "asOf": "2026-12-21",
       "confidence": "cao"
     },
     "debtGdpLevel": {
@@ -205,14 +205,14 @@
     },
     "vnRateCycle": {
       "value": "normal",
-      "reason": "Lãi suất tái cấp vốn giữ nguyên 4.5% từ 19/03/2023 (45 tháng) — chưa có chu kỳ tăng/giảm chính thức. Liên ngân hàng ngày //: qua đêm 2.16%, 1 tuần 3.05%, 3 tháng 8.17%.",
+      "reason": "Lãi suất tái cấp vốn giữ nguyên 4.5% từ 19/03/2023 (45 tháng) — chưa có chu kỳ tăng/giảm chính thức. Liên ngân hàng ngày //: qua đêm 3.82%, 1 tuần 4.19%, 3 tháng 8.25%.",
       "asOf": "2023-03-19",
       "confidence": "cao"
     }
   },
   "vn": {
     "ok": true,
-    "fetchedAt": "2026-12-22T04:04:24.969Z",
+    "fetchedAt": "2026-12-23T03:31:47.391Z",
     "rates": {
       "refi": {
         "value": 4.5,
@@ -226,10 +226,10 @@
       },
       "interbank": {
         "date": null,
-        "overnight": 2.16,
-        "w1": 3.05,
-        "m1": 7.46,
-        "m3": 8.17
+        "overnight": 3.82,
+        "w1": 4.19,
+        "m1": 8.1,
+        "m3": 8.25
       }
     },
     "credit": {
