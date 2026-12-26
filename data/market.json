@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:18:24.761Z",
+  "generatedAt": "2026-12-26T03:15:51.585Z",
   "source": "FRED — Federal Reserve Bank of St. Louis (fred.stlouisfed.org)",
   "thresholds": {
     "yieldBp": 25,
@@ -116,7 +116,7 @@
     },
     "commodities": {
       "value": -1,
-      "reason": "Rổ hàng hoá DBC trên Bản Đồ Tài Sản -2.47%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: Chỉ số hàng hóa IMF +1.5% trong 3 tháng (số liệu tháng 11/2026, trễ ~54 ngày). ⚠ Ngược chiều với Dầu Brent (-19.0%).)",
+      "reason": "Rổ hàng hoá DBC trên Bản Đồ Tài Sản -2.47%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: Chỉ số hàng hóa IMF +1.5% trong 3 tháng (số liệu tháng 11/2026, trễ ~55 ngày). ⚠ Ngược chiều với Dầu Brent (-19.0%).)",
       "asOf": "2026-12-11",
       "confidence": "cao",
       "source": "dautu"
@@ -199,15 +199,15 @@
         "creditYoy": 16.25,
         "policyRate": 4.5
       },
-      "reason": "Dư nợ tín dụng toàn nền kinh tế tháng 10/2026: 20.933.425 tỷ đồng, tăng 16.25% so với cùng kỳ (12.58% từ đầu năm). Lãi suất điều hành (tái cấp vốn) 4.5%.",
+      "reason": "Dư nợ tín dụng toàn nền kinh tế tháng 10/2026: 20.933.425 tỷ đồng, tăng 16.25% so với cùng kỳ (12.58% từ đầu năm). Lãi suất điều hành (tái cấp vốn) 4.5%. ⚠ Không tải được SBV lần này (không đọc được lãi suất tái cấp vốn (SBV có thể đã đổi giao diện)) — đang dùng số liệu lấy lúc 2026-12-25.",
       "asOf": "2026-10-31",
-      "confidence": "cao"
+      "confidence": "thấp"
     },
     "vnRateCycle": {
       "value": "normal",
-      "reason": "Lãi suất tái cấp vốn giữ nguyên 4.5% từ 19/03/2023 (45 tháng) — chưa có chu kỳ tăng/giảm chính thức. Liên ngân hàng ngày //: qua đêm 2.23%, 1 tuần 3.09%, 3 tháng 8.55%.",
+      "reason": "Lãi suất tái cấp vốn giữ nguyên 4.5% từ 19/03/2023 (45 tháng) — chưa có chu kỳ tăng/giảm chính thức. Liên ngân hàng ngày //: qua đêm 2.23%, 1 tuần 3.09%, 3 tháng 8.55%. ⚠ Không tải được SBV lần này (không đọc được lãi suất tái cấp vốn (SBV có thể đã đổi giao diện)) — đang dùng số liệu lấy lúc 2026-12-25.",
       "asOf": "2023-03-19",
-      "confidence": "cao"
+      "confidence": "thấp"
     }
   },
   "vn": {
@@ -238,7 +238,11 @@
       "total": 20933425,
       "ytd": 12.58,
       "yoy": 16.25
-    }
+    },
+    "stale": true,
+    "staleReason": "không đọc được lãi suất tái cấp vốn (SBV có thể đã đổi giao diện)"
   },
-  "errors": []
+  "errors": [
+    "không đọc được lãi suất tái cấp vốn (SBV có thể đã đổi giao diện)"
+  ]
 }
