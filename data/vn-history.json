@@ -934,5 +934,17 @@
   "ibM3": 8.55,
   "creditMonth": "2026-10",
   "creditYoy": 16.25
+ },
+ {
+  "date": "2026-12-29",
+  "refi": 4.5,
+  "refiSince": "2023-03-19",
+  "rediscount": 3,
+  "ibDate": null,
+  "ibOvernight": 3.07,
+  "ibW1": 5.42,
+  "ibM3": 9,
+  "creditMonth": "2026-10",
+  "creditYoy": 16.25
  }
 ]
