@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:48:51.701Z",
+  "generatedAt": "2026-12-30T03:39:29.505Z",
   "source": "FRED — Federal Reserve Bank of St. Louis (fred.stlouisfed.org)",
   "thresholds": {
     "yieldBp": 25,
@@ -11,12 +11,12 @@
   "series": {
     "DGS10": {
       "label": "Lợi suất Trái Phiếu Kho Bạc Mỹ 10 năm (%)",
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "value": 5.04
     },
     "DFF": {
       "label": "Lãi suất Fed Funds hiệu dụng, ngày (%)",
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "value": 4.14
     },
     "M2SL": {
@@ -26,8 +26,8 @@
     },
     "SP500": {
       "label": "S&P 500",
-      "date": "2026-12-24",
-      "value": 7430.93
+      "date": "2026-12-28",
+      "value": 7418.97
     },
     "DTWEXBGS": {
       "label": "Chỉ số USD rộng (Nominal Broad Dollar Index)",
@@ -83,14 +83,14 @@
   "suggestions": {
     "bonds": {
       "value": 1,
-      "reason": "Lợi suất US10Y trên Bản Đồ Tài Sản -12.1 bp/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±8.3 bp/tháng — lợi suất giảm thì giá trái phiếu tăng. (Đối chiếu FRED: Lợi suất 10 năm 5.18% → 5.04% (-14 điểm cơ bản trong 3 tháng; ngưỡng ±25).)",
+      "reason": "Lợi suất US10Y trên Bản Đồ Tài Sản -12.1 bp/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±8.3 bp/tháng — lợi suất giảm thì giá trái phiếu tăng. (Đối chiếu FRED: Lợi suất 10 năm 5.24% → 5.04% (-20 điểm cơ bản trong 3 tháng; ngưỡng ±25).)",
       "asOf": "2026-12-11",
       "confidence": "cao",
       "source": "dautu"
     },
     "stocks": {
       "value": -1,
-      "reason": "S&P 500 trên Bản Đồ Tài Sản -2.70%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: S&P 500 -3.5% trong 3 tháng (7704 → 7431; ngưỡng ±3%).)",
+      "reason": "S&P 500 trên Bản Đồ Tài Sản -2.70%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: S&P 500 -3.4% trong 3 tháng (7684 → 7419; ngưỡng ±3%).)",
       "asOf": "2026-12-11",
       "confidence": "cao",
       "source": "dautu"
@@ -116,7 +116,7 @@
     },
     "commodities": {
       "value": -1,
-      "reason": "Rổ hàng hoá DBC trên Bản Đồ Tài Sản -2.47%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: Chỉ số hàng hóa IMF +1.5% trong 3 tháng (số liệu tháng 11/2026, trễ ~58 ngày). ⚠ Ngược chiều với Dầu Brent (-19.0%).)",
+      "reason": "Rổ hàng hoá DBC trên Bản Đồ Tài Sản -2.47%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: Chỉ số hàng hóa IMF +1.5% trong 3 tháng (số liệu tháng 11/2026, trễ ~59 ngày). ⚠ Ngược chiều với Dầu Brent (-19.0%).)",
       "asOf": "2026-12-11",
       "confidence": "cao",
       "source": "dautu"
@@ -124,7 +124,7 @@
     "fedCycle": {
       "value": "hiking",
       "reason": "Lãi suất Fed 3.63% → 4.14% trong 6 tháng (+0.51 điểm %; ngưỡng ±0,2).",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-28",
       "confidence": "cao"
     },
     "creditInputs": {
@@ -134,7 +134,7 @@
         "treasury10y": 5.04
       },
       "reason": "M2 YoY 6.16% (tháng 11/2026), lãi suất Fed 4.14%, lợi suất 10 năm 5.04%.",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-28",
       "confidence": "cao"
     },
     "debtGdpLevel": {
@@ -205,14 +205,14 @@
     },
     "vnRateCycle": {
       "value": "normal",
-      "reason": "Lãi suất tái cấp vốn giữ nguyên 4.5% từ 19/03/2023 (46 tháng) — chưa có chu kỳ tăng/giảm chính thức. Liên ngân hàng ngày //: qua đêm 3.07%, 1 tuần 5.42%, 3 tháng 9%.",
+      "reason": "Lãi suất tái cấp vốn giữ nguyên 4.5% từ 19/03/2023 (46 tháng) — chưa có chu kỳ tăng/giảm chính thức. Liên ngân hàng ngày //: qua đêm 1.61%, 1 tuần 9.48%, 3 tháng 9%.",
       "asOf": "2023-03-19",
       "confidence": "cao"
     }
   },
   "vn": {
     "ok": true,
-    "fetchedAt": "2026-12-29T04:48:51.685Z",
+    "fetchedAt": "2026-12-30T03:39:29.259Z",
     "rates": {
       "refi": {
         "value": 4.5,
@@ -226,9 +226,9 @@
       },
       "interbank": {
         "date": null,
-        "overnight": 3.07,
-        "w1": 5.42,
-        "m1": 8.46,
+        "overnight": 1.61,
+        "w1": 9.48,
+        "m1": 8.45,
         "m3": 9
       }
     },
