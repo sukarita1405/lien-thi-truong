@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:39:29.505Z",
+  "generatedAt": "2026-12-31T03:48:20.773Z",
   "source": "FRED — Federal Reserve Bank of St. Louis (fred.stlouisfed.org)",
   "thresholds": {
     "yieldBp": 25,
@@ -11,12 +11,12 @@
   "series": {
     "DGS10": {
       "label": "Lợi suất Trái Phiếu Kho Bạc Mỹ 10 năm (%)",
-      "date": "2026-12-28",
-      "value": 5.04
+      "date": "2026-12-29",
+      "value": 5.07
     },
     "DFF": {
       "label": "Lãi suất Fed Funds hiệu dụng, ngày (%)",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "value": 4.14
     },
     "M2SL": {
@@ -26,8 +26,8 @@
     },
     "SP500": {
       "label": "S&P 500",
-      "date": "2026-12-28",
-      "value": 7418.97
+      "date": "2026-12-30",
+      "value": 7331.44
     },
     "DTWEXBGS": {
       "label": "Chỉ số USD rộng (Nominal Broad Dollar Index)",
@@ -36,8 +36,8 @@
     },
     "DCOILBRENTEU": {
       "label": "Dầu Brent (USD/thùng)",
-      "date": "2026-12-22",
-      "value": 93.05
+      "date": "2026-12-29",
+      "value": 88.09
     },
     "PALLFNFINDEXM": {
       "label": "Chỉ số giá toàn bộ hàng hóa IMF (tháng)",
@@ -56,8 +56,8 @@
     },
     "STLFSI4": {
       "label": "Chỉ số Căng thẳng Tài chính St. Louis",
-      "date": "2026-12-18",
-      "value": -0.2358
+      "date": "2026-12-25",
+      "value": -0.7245
     },
     "ECIWAG": {
       "label": "Chỉ số Chi Phí Tiền Lương ECI (tư nhân)",
@@ -83,14 +83,14 @@
   "suggestions": {
     "bonds": {
       "value": 1,
-      "reason": "Lợi suất US10Y trên Bản Đồ Tài Sản -12.1 bp/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±8.3 bp/tháng — lợi suất giảm thì giá trái phiếu tăng. (Đối chiếu FRED: Lợi suất 10 năm 5.24% → 5.04% (-20 điểm cơ bản trong 3 tháng; ngưỡng ±25).)",
+      "reason": "Lợi suất US10Y trên Bản Đồ Tài Sản -12.1 bp/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±8.3 bp/tháng — lợi suất giảm thì giá trái phiếu tăng. (Đối chiếu FRED: Lợi suất 10 năm 5.26% → 5.07% (-19 điểm cơ bản trong 3 tháng; ngưỡng ±25).)",
       "asOf": "2026-12-11",
       "confidence": "cao",
       "source": "dautu"
     },
     "stocks": {
       "value": -1,
-      "reason": "S&P 500 trên Bản Đồ Tài Sản -2.70%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: S&P 500 -3.4% trong 3 tháng (7684 → 7419; ngưỡng ±3%).)",
+      "reason": "S&P 500 trên Bản Đồ Tài Sản -2.70%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: S&P 500 -4.2% trong 3 tháng (7652 → 7331; ngưỡng ±3%).)",
       "asOf": "2026-12-11",
       "confidence": "cao",
       "source": "dautu"
@@ -104,19 +104,19 @@
     },
     "oilTrend": {
       "value": -1,
-      "reason": "Brent -19.0% trong 3 tháng (115 → 93 USD; ngưỡng ±5%).",
-      "asOf": "2026-12-22",
+      "reason": "Brent -22.7% trong 3 tháng (114 → 88 USD; ngưỡng ±5%).",
+      "asOf": "2026-12-29",
       "confidence": "cao"
     },
     "oilMaturity": {
       "value": "fresh",
       "reason": "Xu hướng giảm của Dầu đã kéo dài khoảng 1 tháng (từ 9 tháng trở lên coi là \"Đã Kéo Dài\").",
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-29",
       "confidence": "trung bình"
     },
     "commodities": {
       "value": -1,
-      "reason": "Rổ hàng hoá DBC trên Bản Đồ Tài Sản -2.47%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: Chỉ số hàng hóa IMF +1.5% trong 3 tháng (số liệu tháng 11/2026, trễ ~59 ngày). ⚠ Ngược chiều với Dầu Brent (-19.0%).)",
+      "reason": "Rổ hàng hoá DBC trên Bản Đồ Tài Sản -2.47%/tháng (cột \"TB 3 tháng\" = trung bình 3 tháng gần nhất); ngưỡng ±1%/tháng. (Đối chiếu FRED: Chỉ số hàng hóa IMF +1.5% trong 3 tháng (số liệu tháng 11/2026, trễ ~60 ngày). ⚠ Ngược chiều với Dầu Brent (-22.7%).)",
       "asOf": "2026-12-11",
       "confidence": "cao",
       "source": "dautu"
@@ -124,17 +124,17 @@
     "fedCycle": {
       "value": "hiking",
       "reason": "Lãi suất Fed 3.63% → 4.14% trong 6 tháng (+0.51 điểm %; ngưỡng ±0,2).",
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "confidence": "cao"
     },
     "creditInputs": {
       "value": {
         "m2yoy": 6.16,
         "fedRate": 4.14,
-        "treasury10y": 5.04
+        "treasury10y": 5.07
       },
-      "reason": "M2 YoY 6.16% (tháng 11/2026), lãi suất Fed 4.14%, lợi suất 10 năm 5.04%.",
-      "asOf": "2026-12-28",
+      "reason": "M2 YoY 6.16% (tháng 11/2026), lãi suất Fed 4.14%, lợi suất 10 năm 5.07%.",
+      "asOf": "2026-12-29",
       "confidence": "cao"
     },
     "debtGdpLevel": {
@@ -169,8 +169,8 @@
     },
     "usdFundingStress": {
       "value": "no",
-      "reason": "Chỉ số Căng thẳng Tài chính St. Louis = -0.24 (trên 1 là căng thẳng rõ, dưới 0 là thấp hơn bình thường). Đây là chỉ báo đại diện, không đo trực tiếp thanh khoản USD.",
-      "asOf": "2026-12-18",
+      "reason": "Chỉ số Căng thẳng Tài chính St. Louis = -0.72 (trên 1 là căng thẳng rõ, dưới 0 là thấp hơn bình thường). Đây là chỉ báo đại diện, không đo trực tiếp thanh khoản USD.",
+      "asOf": "2026-12-25",
       "confidence": "trung bình"
     },
     "eci": {
@@ -205,14 +205,14 @@
     },
     "vnRateCycle": {
       "value": "normal",
-      "reason": "Lãi suất tái cấp vốn giữ nguyên 4.5% từ 19/03/2023 (46 tháng) — chưa có chu kỳ tăng/giảm chính thức. Liên ngân hàng ngày //: qua đêm 1.61%, 1 tuần 9.48%, 3 tháng 9%.",
+      "reason": "Lãi suất tái cấp vốn giữ nguyên 4.5% từ 19/03/2023 (46 tháng) — chưa có chu kỳ tăng/giảm chính thức. Liên ngân hàng ngày //: qua đêm 0.49%, 1 tuần 11.07%, 3 tháng 6.93%.",
       "asOf": "2023-03-19",
       "confidence": "cao"
     }
   },
   "vn": {
     "ok": true,
-    "fetchedAt": "2026-12-30T03:39:29.259Z",
+    "fetchedAt": "2026-12-31T03:48:20.583Z",
     "rates": {
       "refi": {
         "value": 4.5,
@@ -226,10 +226,10 @@
       },
       "interbank": {
         "date": null,
-        "overnight": 1.61,
-        "w1": 9.48,
-        "m1": 8.45,
-        "m3": 9
+        "overnight": 0.49,
+        "w1": 11.07,
+        "m1": 9.71,
+        "m3": 6.93
       }
     },
     "credit": {
